@@ -119,3 +119,128 @@ th {
     color: #6b7280;
     font-size: 13px;
 }
+
+/* [MELHORIA - Front] Estilos novos: filtros com busca, paginação e
+   responsividade (tabelas com scroll horizontal, layout empilhado no
+   mobile). Nada acima desta linha foi alterado. */
+
+.filters {
+    flex-wrap: wrap;
+}
+
+.filters input[type="search"] {
+    min-width: 220px;
+}
+
+.filters button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #2f6fed;
+    color: #fff;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background: #2558c4;
+}
+
+.clear-filters {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.results-info {
+    margin: 0 0 10px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-wrap table {
+    min-width: 720px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 24px 10px;
+}
+
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 16px;
+}
+
+.page-link {
+    padding: 6px 12px;
+    border: 1px solid #d5d8e0;
+    border-radius: 6px;
+    background: #fff;
+    color: #1f2430;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.page-link:hover {
+    border-color: #2f6fed;
+    color: #2f6fed;
+}
+
+.page-link.current {
+    background: #2f6fed;
+    border-color: #2f6fed;
+    color: #fff;
+    pointer-events: none;
+}
+
+.page-link.disabled {
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+.page-ellipsis {
+    padding: 6px 2px;
+    color: #6b7280;
+}
+
+@media (max-width: 720px) {
+    .topbar {
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px 16px;
+        text-align: center;
+    }
+
+    .topbar nav a {
+        margin: 0 10px;
+    }
+
+    .container {
+        padding: 16px 10px;
+    }
+
+    .card {
+        padding: 14px;
+    }
+
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filters select,
+    .filters input[type="search"],
+    .filters button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pagination {
+        justify-content: center;
+    }
+}

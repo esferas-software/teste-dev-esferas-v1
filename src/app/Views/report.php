@@ -4,6 +4,8 @@
         Tempo de geração:
         <span class="badge timing <?= $elapsedMs < 500 ? 'fast' : '' ?>"><?= $elapsedMs ?> ms</span>
     </p>
+    <?php // [MELHORIA - Front] .table-wrap dá scroll horizontal à tabela em telas estreitas. ?>
+    <div class="table-wrap">
     <table>
         <thead>
             <tr>
@@ -28,4 +30,5 @@
             <?php endforeach; ?>
         </tbody>
     </table>
+    </div>
 </div>
